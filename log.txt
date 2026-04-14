@@ -1,0 +1,26 @@
+[2026-04-10 08:21:12] ==================================================
+[2026-04-10 08:21:12] SESSION START — scanning folder: hdfs_data
+[2026-04-10 08:21:12] SCAN COMPLETE — 1 duplicate group(s) found
+[2026-04-10 08:24:35] SKIP: Group 1 — no action taken
+[2026-04-10 08:46:42] ==================================================
+[2026-04-10 08:46:42] SESSION START — scanning folder: hdfs_data
+[2026-04-10 08:46:42] SCAN COMPLETE — 1 duplicate group(s) found
+[2026-04-10 08:47:04] KEEP: cat1.jpg
+[2026-04-10 08:47:04] DELETE: cat2.jpg (moved to trash)
+[2026-04-10 08:47:07] HDFS DELETE: cat2.jpg
+[2026-04-10 08:47:07] SUMMARY — scanned:2 groups:1 dupes:2 saved:148.40KB
+[2026-04-10 08:53:13] ==================================================
+[2026-04-10 08:53:13] SESSION START — scanning folder: hdfs_data
+[2026-04-10 08:53:13] SCAN COMPLETE — 0 duplicate group(s) found
+[2026-04-10 08:53:13] SUMMARY — scanned:1 groups:0 dupes:0 saved:0.00KB
+[2026-04-12 08:29:57] ==================================================
+[2026-04-12 08:29:57] SESSION START — scanning folder: hdfs_data
+[2026-04-12 08:29:57] SCAN COMPLETE — 0 duplicate group(s) found
+[2026-04-12 08:29:57] SUMMARY — scanned:1 groups:0 dupes:0 saved:0.00KB
+[2026-04-12 08:43:17] ==================================================
+[2026-04-12 08:43:17] SESSION START — scanning folder: hdfs_data
+[2026-04-12 08:43:17] SCAN COMPLETE — 1 duplicate group(s) found
+[2026-04-12 08:44:02] KEEP: cat1.jpg
+[2026-04-12 08:44:02] DELETE: cat2.jpg (moved to trash)
+[2026-04-12 08:44:06] HDFS DELETE: cat2.jpg
+[2026-04-12 08:44:06] SUMMARY — scanned:2 groups:1 dupes:2 saved:148.40KB
